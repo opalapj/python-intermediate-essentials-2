@@ -1,3 +1,5 @@
 - single vs double underscore in instance variables and so on
 - super().__init__()
+- __dict__ vs dir()
+- x.f() is exactly equivalent to MyClass.f(x)
 - 
