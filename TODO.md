@@ -1,7 +1,1 @@
-- single vs double underscore in instance variables, methods and so on
-- super().__init__()
-- __dict__ vs dir()
-- x.f() is exactly equivalent to MyClass.f(x)
-- pre-equipped attributes and methods e.g. __dict__, __module__ etc.
-- callbacks e.g. __init__, __str__
 - 
