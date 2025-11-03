@@ -1,0 +1,3 @@
+- single vs double underscore in instance variables and so on
+- super().__init__()
+- 
